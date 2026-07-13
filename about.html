@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>About – ABC Diagnostic Laboratory</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Learn about ABC Diagnostic Laboratory, an independent owner‑operated medical lab in Canada." />
+
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #f5f7fb;
+      color: #222;
+    }
+    header {
+      background: #0b4f6c;
+      color: #fff;
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header .logo {
+      font-weight: 700;
+      font-size: 1.1rem;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 16px;
+      font-size: 0.95rem;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .section {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 32px 24px;
+    }
+    .section h1 {
+      font-size: 1.8rem;
+      margin-bottom: 12px;
+      color: #0b4f6c;
+    }
+    .section p {
+      font-size: 1rem;
+      line-height: 1.6;
+      margin-bottom: 16px;
+    }
+    .highlight-box {
+      background: #fff;
+      padding: 20px;
+      border-radius: 6px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+      margin-top: 24px;
+    }
+    .highlight-box h2 {
+      font-size: 1.3rem;
+      margin-top: 0;
+      color: #0b4f6c;
+    }
+    footer {
+      margin-top: 32px;
+      padding: 16px 24px;
+      background: #0b4f6c;
+      color: #fff;
+      font-size: 0.85rem;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">ABC Diagnostic Laboratory</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <h1>About Our Laboratory</h1>
+      <p>
+        ABC Diagnostic Laboratory is an independent, owner‑operated medical testing facility
+        serving patients, clinics, and healthcare professionals across Canada.
+      </p>
+
+      <p>
+        The laboratory is run by a highly experienced <strong>laboratory technologist</strong> who
+        personally oversees every stage of the testing process — from sample handling to
+        final reporting. This ensures accuracy, reliability, and consistent quality in all
+        diagnostic results.
+      </p>
+
+      <p>
+        Our mission is simple: provide fast, dependable, and professional laboratory services
+        with clear communication and patient‑focused care.
+      </p>
+
+      <div class="highlight-box">
+        <h2>Our Values</h2>
+        <p><strong>Accuracy:</strong> Every test is processed with strict quality control.</p>
+        <p><strong>Trust:</strong> We work closely with doctors and clinics to support patient care.</p>
+        <p><strong>Speed:</strong> We aim for fast turnaround times without compromising quality.</p>
+        <p><strong>Professionalism:</strong> Clear, easy‑to‑understand reports for both patients and physicians.</p>
+      </div>
+
+      <div class="highlight-box">
+        <h2>Experience & Background</h2>
+        <p>
+          With years of hands‑on experience in medical diagnostics, our lab technologist has
+          worked with a wide range of clinical tests, including hematology, biochemistry,
+          hormone panels, and specialized diagnostic procedures.
+        </p>
+        <p>
+          ABC Diagnostic Laboratory continues to grow through dedication, expertise, and
+          commitment to high‑quality patient care.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> ABC Diagnostic Laboratory – All rights reserved.
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
